@@ -7924,6 +7924,6 @@ if antiDieEnabled then
         task.wait(1.5)  -- wait a bit for character to load
         startAntiDie()
     end)
-end)()
+end
 
-
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Villatoroc/Anti-bat-/refs/heads/main/Anti%20bat%20vent"))()
